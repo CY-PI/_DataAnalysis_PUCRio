@@ -3,8 +3,7 @@
 Este MVP faz a análise exploratória e pré-processamento do dataset *Customer Personality Analysis* (Kaggle), preparando os dados para um modelo de clustering não supervisionado de categorização de clientes.
 
 ## Conteúdo
-- `Análise de Dados e Boas Práticas (40530010055_20260_02)_v3_CustomerProfiling.ipynb`: contém explicação detalhada sobre o projeto, bibliotecas utilizadas, análises, decisões, resultados e código
-    - Link Colab: https://colab.research.google.com/drive/1MyVNvBZw8NM0gZqjzvIw0W_6o9lttpMS?usp=sharing
+- `Análise de Dados e Boas Práticas (40530010055_20260_02)_v3_CustomerProfiling.ipynb`: contém explicação detalhada sobre o projeto, bibliotecas utilizadas, análises, decisões, resultados e código.
 - `marketing_campaign.csv`: dados originais (2240 linhas, separador tab)
 
 ## Bibliotecas utilizadas (item 3.1 do notebook)
@@ -19,3 +18,5 @@ tabulate: 0.9.0
 ## Como executar
 1. Abra o notebook acima e clique no botão "Open on Colab".
 2. Execute `Run all` para rodar o notebook.
+   
+    - Link Colab: https://colab.research.google.com/drive/1MyVNvBZw8NM0gZqjzvIw0W_6o9lttpMS?usp=sharing
