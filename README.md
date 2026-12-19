@@ -16,7 +16,7 @@ scikit-learn: 1.6.1
 tabulate: 0.9.0
 
 ## Como executar
-1. Abra o notebook acima e clique no botão "Open on Colab".
+1. Abra o notebook acima e clique no botão "Open on Colab", ou clique no link abaixo.
 2. Execute `Run all` para rodar o notebook.
    
-    - Link Colab: https://colab.research.google.com/drive/1MyVNvBZw8NM0gZqjzvIw0W_6o9lttpMS?usp=sharing
+**Link Colab:** https://colab.research.google.com/drive/1MyVNvBZw8NM0gZqjzvIw0W_6o9lttpMS?usp=sharing
